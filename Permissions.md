@@ -6,6 +6,8 @@
 > **Permission - `hideplayer`**
 ### reload
 > **Permission - `hideplayer.reload`**
+### dropitem
+> **Permission - `hideplayer.dropitem`**
 ### hide
 > **Permission - `hideplayer.hide`**
 ### show
