@@ -12,3 +12,4 @@
 - Cooldown timer message.
 - Option to disable visibility toggle item.
 - Placeholders which will return "true" or "false" depending on weather a player has other players visibility turned on or off.
+- Option to give visibility toggle item only to people with hideplayer.item permission
