@@ -12,3 +12,5 @@
 > **Permission - `hideplayer.hide`**
 ### show
 > **Permission - `hideplayer.show`**
+### item
+> **Permission - `hideplayer.item`**
