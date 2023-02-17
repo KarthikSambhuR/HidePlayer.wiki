@@ -1,1 +1,1 @@
-# [Click Here](https://pixelplayz.ga/hideplayer/wiki)
+# Wiki has been moved [here](https://pixelplayz.ga/hideplayer/wiki)
