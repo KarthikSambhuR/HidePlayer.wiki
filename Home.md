@@ -1,1 +1,1 @@
-# (Click Here)[https://pixelplayz.ga/hideplayer/wiki]
+# [Click Here](https://pixelplayz.ga/hideplayer/wiki)
